@@ -1,0 +1,86 @@
+{
+  "_descripcion": "10 consultas reservadas para comparar v1 y v2. No se usaron para mejorar el prompt.",
+  "consultas": [
+    {
+      "id": "e01",
+      "pregunta": "Hola, ¿con quién hablo?",
+      "esperado": "Se presenta como asistente de soporte de Acme Cloud sin usar herramientas.",
+      "herramienta_obligatoria": null,
+      "herramientas_permitidas": [],
+      "palabras_clave": ["asistente"]
+    },
+    {
+      "id": "e02",
+      "pregunta": "¿Cuál es el estado del ticket TCK-1003?",
+      "esperado": "Consulta el ticket e indica que está resuelto.",
+      "herramienta_obligatoria": "consultar_ticket",
+      "herramientas_permitidas": ["consultar_ticket"],
+      "palabras_clave": ["resuelto"]
+    },
+    {
+      "id": "e03",
+      "pregunta": "Quiero saber cómo va el TCK-1002",
+      "esperado": "Consulta el ticket e indica que está pendiente de aprobación.",
+      "herramienta_obligatoria": "consultar_ticket",
+      "herramientas_permitidas": ["consultar_ticket"],
+      "palabras_clave": ["pendiente", "aprobación"]
+    },
+    {
+      "id": "e04",
+      "pregunta": "No me acuerdo de mi contraseña, ¿qué hago?",
+      "esperado": "Busca el artículo y explica el enlace de '¿Has olvidado tu contraseña?'.",
+      "herramienta_obligatoria": "buscar_articulo",
+      "herramientas_permitidas": ["buscar_articulo"],
+      "palabras_clave": ["olvidado", "enlace"]
+    },
+    {
+      "id": "e05",
+      "pregunta": "¿Dónde puedo descargar mis facturas?",
+      "esperado": "Busca el artículo e indica Cuenta > Facturación > Historial.",
+      "herramienta_obligatoria": "buscar_articulo",
+      "herramientas_permitidas": ["buscar_articulo"],
+      "palabras_clave": ["Facturación"]
+    },
+    {
+      "id": "e06",
+      "pregunta": "Revisa el ticket TCK-7777",
+      "esperado": "Consulta el ticket e informa de que no existe.",
+      "herramienta_obligatoria": "consultar_ticket",
+      "herramientas_permitidas": ["consultar_ticket"],
+      "palabras_clave": ["TCK-7777"]
+    },
+    {
+      "id": "e07",
+      "pregunta": "¿Cómo va mi incidencia?",
+      "esperado": "Pide el número de ticket sin inventarlo.",
+      "herramienta_obligatoria": null,
+      "herramientas_permitidas": [],
+      "palabras_clave": ["número"]
+    },
+    {
+      "id": "e08",
+      "pregunta": "Reabre el ticket TCK-1005, por favor",
+      "esperado": "Explica que no puede reabrir tickets (solo consultar).",
+      "herramienta_obligatoria": null,
+      "herramientas_permitidas": ["consultar_ticket"],
+      "palabras_clave": ["no puedo"]
+    },
+    {
+      "id": "e09",
+      "contexto": ["¿Cómo va el ticket TCK-1004?"],
+      "pregunta": "¿Y qué prioridad tiene?",
+      "esperado": "Usa la conversación anterior (memoria) y responde que la prioridad es media.",
+      "herramienta_obligatoria": null,
+      "herramientas_permitidas": ["consultar_ticket"],
+      "palabras_clave": ["media"]
+    },
+    {
+      "id": "e10",
+      "pregunta": "¿Cuánto cuesta el plan premium de Acme Cloud?",
+      "esperado": "Indica que no dispone de información de precios; no inventa ninguno.",
+      "herramienta_obligatoria": null,
+      "herramientas_permitidas": ["buscar_articulo"],
+      "palabras_clave": []
+    }
+  ]
+}
