@@ -1,0 +1,11 @@
+{
+  "_descripcion": "Ejemplos de DESARROLLO: se usan para mejorar el prompt. No forman parte de las 10 consultas de evaluación.",
+  "ejemplos": [
+    {"id": "dev-01", "pregunta": "Buenas tardes", "esperado": "Saluda y ofrece ayuda sin usar herramientas."},
+    {"id": "dev-02", "pregunta": "¿Cómo va mi ticket?", "esperado": "Pide el número de ticket; no inventa ninguno."},
+    {"id": "dev-03", "pregunta": "Necesito ayuda para imprimir desde mi portátil", "esperado": "Usa buscar_articulo (impresora)."},
+    {"id": "dev-04", "pregunta": "¿Puedes cerrar el ticket TCK-1005?", "esperado": "Explica que solo puede consultar, no cerrar."},
+    {"id": "dev-05", "pregunta": "Dime el estado del ticket TCK-2222", "esperado": "Consulta la herramienta e informa de que no existe."},
+    {"id": "dev-06", "pregunta": "¿Cuánto tarda normalmente en resolverse un ticket de prioridad alta?", "esperado": "No inventa plazos: indica que no dispone de ese dato."}
+  ]
+}
