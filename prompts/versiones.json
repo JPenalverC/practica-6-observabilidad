@@ -1,0 +1,14 @@
+{
+  "v1": {
+    "archivo": "soporte_v1.txt",
+    "descripcion": "Versión inicial: rol, idioma y herramientas.",
+    "langfuse_version": 1,
+    "langsmith_commit": "7853f97a1673089bbccc4be05502cf4be47cbf0b04cc9a31e1a33fe9d98e4cf9"
+  },
+  "v2": {
+    "archivo": "soporte_v2.txt",
+    "descripcion": "Versión mejorada con los ejemplos de desarrollo.",
+    "langfuse_version": 2,
+    "langsmith_commit": "a15e76a89eeb8080324484b7abc805f99c085ca8858fddc35bf6699a6bef01d9"
+  }
+}
